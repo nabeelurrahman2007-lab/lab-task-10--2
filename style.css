@@ -1,0 +1,51 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #D4AF37;
+}
+
+nav {
+    background-color: #B08D26;
+    padding: 20px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    font-size: 17px;
+}
+
+nav a:hover {
+    background-color: #D4AF37;
+    color: black;
+}
+
+.container {
+    background-color: white;
+    width: 70%;
+    margin: 50px auto;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+h1 {
+    color: #B08D26;
+    text-align: center;
+}
+
+h2 {
+    color: rgb(255, 201, 24);
+}
+
+p, li {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.container a {
+    color: #FAF9F6;
+    font-size: 18px;
+}
